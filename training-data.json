@@ -1,0 +1,142 @@
+[
+  {
+    "text": "We decided to use PostgreSQL for the production database.",
+    "label": "decision"
+  },
+  {
+    "text": "The final choice is React for the frontend.",
+    "label": "decision"
+  },
+  {
+    "text": "Let us move the release to Friday.",
+    "label": "decision"
+  },
+  {
+    "text": "The team agreed that all pull requests need two reviewers.",
+    "label": "decision"
+  },
+  {
+    "text": "Use port 3001 for the backend from now on.",
+    "label": "decision"
+  },
+  {
+    "text": "The application deadline is August 20.",
+    "label": "deadline"
+  },
+  {
+    "text": "Please submit the report before Friday at 5 PM.",
+    "label": "deadline"
+  },
+  {
+    "text": "Registration closes on September 15.",
+    "label": "deadline"
+  },
+  {
+    "text": "The presentation is due tomorrow.",
+    "label": "deadline"
+  },
+  {
+    "text": "Complete the testing by the end of this week.",
+    "label": "deadline"
+  },
+  {
+    "text": "Changing the redirect URI fixed the login error.",
+    "label": "solution"
+  },
+  {
+    "text": "Run npm install before starting the server.",
+    "label": "solution"
+  },
+  {
+    "text": "The issue was solved by resetting the bot token.",
+    "label": "solution"
+  },
+  {
+    "text": "Use the Guilds intent to receive slash-command interactions.",
+    "label": "solution"
+  },
+  {
+    "text": "Restarting the service cleared the connection problem.",
+    "label": "solution"
+  },
+  {
+    "text": "Here is the documentation link for the Discord API.",
+    "label": "resource"
+  },
+  {
+    "text": "This GitHub repository contains the starter code.",
+    "label": "resource"
+  },
+  {
+    "text": "Use this tutorial to learn SQLite.",
+    "label": "resource"
+  },
+  {
+    "text": "The design file is available at this link.",
+    "label": "resource"
+  },
+  {
+    "text": "Here is the meeting recording and reference material.",
+    "label": "resource"
+  },
+  {
+    "text": "How should we handle authentication?",
+    "label": "question"
+  },
+  {
+    "text": "Does anyone know why deployment is failing?",
+    "label": "question"
+  },
+  {
+    "text": "Which database should we use?",
+    "label": "question"
+  },
+  {
+    "text": "Can someone explain the API permissions?",
+    "label": "question"
+  },
+  {
+    "text": "What is the final deadline?",
+    "label": "question"
+  },
+  {
+    "text": "Thanks!",
+    "label": "normal"
+  },
+  {
+    "text": "Good morning everyone.",
+    "label": "normal"
+  },
+  {
+    "text": "That sounds good.",
+    "label": "normal"
+  },
+  {
+    "text": "I agree.",
+    "label": "normal"
+  },
+  {
+    "text": "See you later.",
+    "label": "normal"
+  },
+  {
+    "text": "lol",
+    "label": "normal"
+  },
+  {
+    "text": "Okay",
+    "label": "normal"
+  },
+  {
+    "text": "Nice work",
+    "label": "normal"
+  },
+  {
+    "text": "I am joining now.",
+    "label": "normal"
+  },
+  {
+    "text": "What are you having for lunch?",
+    "label": "normal"
+  }
+]

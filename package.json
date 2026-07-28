@@ -1,0 +1,21 @@
+{
+  "name": "server-memory-bot",
+  "version": "1.0.0",
+  "description": "Discord server memory bot with a locally trained classifier, SQLite search, and Mistral answers.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "node deploy-commands.js",
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@mistralai/mistralai": "^1.9.0",
+    "better-sqlite3": "^11.8.1",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0",
+    "natural": "^8.0.1"
+  }
+}
