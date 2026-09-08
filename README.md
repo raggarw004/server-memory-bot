@@ -2,7 +2,7 @@
 
 A Discord bot that:
 
-1. Watches only administrator-selected channels.
+1. Watches only administrator selected channels.
 2. Runs a locally trained Naive Bayes classifier on new messages.
 3. Saves likely decisions, deadlines, solutions, resources, and questions in SQLite.
 4. Searches saved memories locally.
