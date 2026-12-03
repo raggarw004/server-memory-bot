@@ -1,17 +1,12 @@
 # Server Memory Bot
 
-A Discord bot that:
+Server Memory Bot saves useful messages from your Discord server so you can find them later. It only watches channels chosen by an administrator.
 
-1. Watches only administrator selected channels.
-2. Runs a locally trained Naive Bayes classifier on new messages.
-3. Saves likely decisions, deadlines, solutions, resources, and questions in SQLite.
-4. Searches saved memories locally.
-5. Sends only the most relevant memories to Mistral.
-6. Returns a grounded answer with links to the original Discord messages.
+A locally trained Naive Bayes classifier looks for decisions, deadlines, solutions, resources and questions in new messages and saves likely matches in SQLite. When you ask a question, the bot searches those saved messages locally and sends only the most relevant ones to Mistral. You get an answer based on those messages, with links back to the original conversation.
 
-## Important
+## Before you start
 
-- This starter stores **new messages only** after `/setup-memory`.
-- Enable **Message Content Intent** in the Discord Developer Portal.
-- Never commit `.env`.
-- Expand `training-data.json` with examples from your intended community, then delete `classifier.json` and restart to retrain.
+- Run `/setup-memory` to choose a channel. The bot only saves new messages from that point on
+- Enable Message Content Intent in the Discord Developer Portal
+- Keep `.env` out of version control
+- Add examples from your community to `training-data.json`, then delete `classifier.json` and restart the bot to retrain it
